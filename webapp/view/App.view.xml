@@ -3,7 +3,7 @@
     xmlns="sap.m">
     <Page id="page" title="{i18n>title}">
     <content>
-    <Text id="testid" text="pavi" />
+    <Text id="testid" text="kavi" />
     </content>
     </Page>
 </mvc:View>
