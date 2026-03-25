@@ -5,6 +5,7 @@ sap.ui.define([
 
     return Controller.extend("com.test.app.testhelloworld.controller.App", {
         onInit() {
+            //testing for remote push
         }
     });
 });
